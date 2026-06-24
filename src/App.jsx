@@ -13,7 +13,6 @@ import Doctors from './components/sections/Doctors'
 import BeforeAfter from './components/sections/BeforeAfter'
 import Testimonials from './components/sections/Testimonials'
 import AppointmentCTA from './components/sections/AppointmentCTA'
-import GoogleReviews from './components/sections/GoogleReviews'
 import FAQ from './components/sections/FAQ'
 import Contact from './components/sections/Contact'
 
@@ -33,7 +32,6 @@ function App() {
         <BeforeAfter />
         <Testimonials />
         <AppointmentCTA />
-        <GoogleReviews />
         <FAQ />
         <Contact />
       </main>

@@ -3,7 +3,6 @@ import { ChevronLeft, ChevronRight, Star } from 'lucide-react'
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion'
 import SectionWrapper from '../layout/SectionWrapper'
 import Card from '../ui/Card'
-import { googleReviews } from '../../data/googleReviews'
 import { cn } from '../../utils/cn'
 
 function StarRating({ rating }) {
