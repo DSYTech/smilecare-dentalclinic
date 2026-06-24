@@ -1,38 +1,59 @@
+/** @typedef {import('../components/ui/testimonials-columns-1').Testimonial} Testimonial */
+
+/** @type {Testimonial[]} */
 export const testimonials = [
   {
-    id: 1,
-    name: 'Jennifer Walsh',
-    rating: 5,
-    review:
-      'The most comfortable dental experience I have ever had. Dr. Mitchell and her team made me feel at ease from the moment I walked in. My smile has never looked better.',
-    image:
-      'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&h=200&fit=crop&q=80',
+    text: 'The team made me feel comfortable from the moment I walked in. My teeth whitening treatment exceeded my expectations and the results were amazing.',
+    image: 'https://randomuser.me/api/portraits/women/32.jpg',
+    name: 'Sarah Johnson',
+    role: 'Teeth Whitening Patient',
   },
   {
-    id: 2,
-    name: 'Michael Thompson',
-    rating: 5,
-    review:
-      'I was nervous about getting implants, but the process was seamless and virtually pain-free. SmileCare exceeded every expectation. Highly recommend to anyone.',
-    image:
-      'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop&q=80',
+    text: 'I was nervous about getting dental implants, but the entire process was smooth and pain-free. The results look completely natural.',
+    image: 'https://randomuser.me/api/portraits/men/41.jpg',
+    name: 'Michael Davis',
+    role: 'Dental Implant Patient',
   },
   {
-    id: 3,
-    name: 'Lisa Park',
-    rating: 5,
-    review:
-      'Our whole family comes here now. The pediatric team is wonderful with our kids, and the office feels more like a spa than a clinic. Five stars all around.',
-    image:
-      'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&h=200&fit=crop&q=80',
+    text: 'The doctors explained every step clearly and made my root canal treatment stress-free. I highly recommend this clinic.',
+    image: 'https://randomuser.me/api/portraits/women/54.jpg',
+    name: 'Emily Roberts',
+    role: 'Root Canal Patient',
   },
   {
-    id: 4,
-    name: 'David Okonkwo',
-    rating: 5,
-    review:
-      'Professional, modern, and genuinely caring. My Invisalign treatment was completed ahead of schedule, and the results are incredible. Thank you, SmileCare!',
-    image:
-      'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&h=200&fit=crop&q=80',
+    text: 'My daughter loves visiting SmileCare. The staff is incredibly friendly and knows how to make children feel comfortable.',
+    image: 'https://randomuser.me/api/portraits/women/67.jpg',
+    name: 'Jennifer Wilson',
+    role: 'Parent of Pediatric Patient',
+  },
+  {
+    text: 'I completed my Invisalign treatment here and couldn\'t be happier with my smile. Professional service from start to finish.',
+    image: 'https://randomuser.me/api/portraits/men/29.jpg',
+    name: 'Daniel Martinez',
+    role: 'Invisalign Patient',
+  },
+  {
+    text: 'The clinic is modern, clean, and equipped with the latest technology. Every appointment has been a great experience.',
+    image: 'https://randomuser.me/api/portraits/women/21.jpg',
+    name: 'Olivia Thompson',
+    role: 'Long-Term Patient',
+  },
+  {
+    text: 'I had an emergency tooth issue and they accommodated me immediately. Exceptional care and professionalism.',
+    image: 'https://randomuser.me/api/portraits/men/52.jpg',
+    name: 'James Anderson',
+    role: 'Emergency Care Patient',
+  },
+  {
+    text: 'The dentists genuinely care about their patients. They listened to my concerns and provided the perfect treatment plan.',
+    image: 'https://randomuser.me/api/portraits/women/45.jpg',
+    name: 'Sophia Miller',
+    role: 'Cosmetic Dentistry Patient',
+  },
+  {
+    text: 'From booking my appointment to completing treatment, everything was seamless. I finally have the confidence to smile again.',
+    image: 'https://randomuser.me/api/portraits/men/35.jpg',
+    name: 'Christopher Brown',
+    role: 'Smile Makeover Patient',
   },
 ]
